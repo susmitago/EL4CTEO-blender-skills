@@ -130,7 +130,7 @@ In a test scene, swapping joint assignments passed a rest-pose check. Sampling t
 
 ## Development
 
-Edit the shared helper in `shared/_bpyx.py` and run `python tools/sync_shared.py` after changes. See [AGENTS.md](AGENTS.md) for the execution contract and test guidance.
+Edit the shared helper in [`shared/_bpyx.py`](shared/_bpyx.py) and run `python tools/sync_shared.py` after changes. See the [sync script](tools/sync_shared.py) and [test runner](tests/run_all.py) for the checks that cover shared changes. See [AGENTS.md](AGENTS.md) for the execution contract and test guidance.
 
 ```bash
 python tools/sync_shared.py --check
